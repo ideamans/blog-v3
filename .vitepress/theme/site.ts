@@ -38,6 +38,8 @@ const categoryHref = (basename: string) => `/${basename}/index.html`
 export const site: BlogSite = {
   title: "ideaman's Blog",
   reading: 'アイデアマンズブログ',
+  footerStyle: 'band',
+  tagline: 'フロントエンド高速化・画像軽量化で「Webフィットネス」を推進するアイデアマンズのブログ',
   logo: '/blog.svg',
   origin: 'https://blog.ideamans.com',
   utmSource: 'blog.ideamans.com',
