@@ -123,7 +123,13 @@ image: /path/to/image.png  # オプション：OGP画像（省略時は自動生
   knowledge の `incoming/blog.zip` の置き換えだけを許す。他のサイトにも他のセットの zip にも書けない
 - 手元の `./deploy.sh`（`~/.ssh/config` の `web-g6`）も、ビルド・サイトの rsync・zip の送信を同じようにまとめて行う
 
-**OGP画像の自動生成:**
+**OGP画像（2026-11-30〜）:** 新しく作るときは **HTML の版下から書き出す**（notes と同じ仕組み）。
+`ogp/<年>/<slug>.html` を書いて `yarn ogp` → `public/ogp/<年>/<slug>.jpg` を frontmatter の `image:` に入れる。
+仕組みと型は `@ideamans/blog-theme` の README の「OGP」、手順はスキル `blog-ogp`（`/plugin install blog-ogp@ideamans-private`）。
+色とマークは `ogp.config.json`（blog の青 `#3582b2`）。Streamline のアイコンを使った画像を初めて出すときは、
+フッターに「Icons by Streamline」を足す（`BlogLayout` の `#footer-legal`。notes の `Layout.vue` が例）。
+
+**OGP画像の自動生成（従来）:**
 - `image` 省略時: `banners.ideamans.com` でタイトル・日付・著者から動的生成
 - Twitter Card: `alogorithm2.ideamans.com` でアルゴリズム生成画像
 

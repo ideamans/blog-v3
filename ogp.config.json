@@ -1,0 +1,8 @@
+{
+  "name": "ideaman's Blog",
+  "mark": "public/blog.svg",
+  "accent": "#3582b2",
+  "accentOnDark": "#8cc8ec",
+  "src": "ogp",
+  "out": "public/ogp"
+}
