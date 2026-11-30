@@ -36,7 +36,8 @@ const headerCategories = categories
 const categoryHref = (basename: string) => `/${basename}/index.html`
 
 export const site: BlogSite = {
-  title: 'アイデアマンズブログ',
+  title: "ideaman's Blog",
+  reading: 'アイデアマンズブログ',
   logo: '/blog.svg',
   origin: 'https://blog.ideamans.com',
   utmSource: 'blog.ideamans.com',
