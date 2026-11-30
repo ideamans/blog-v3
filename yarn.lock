@@ -122,10 +122,10 @@
   resolved "https://registry.yarnpkg.com/@iconify/types/-/types-2.0.0.tgz#ab0e9ea681d6c8a1214f30cd741fe3a20cc57f57"
   integrity sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==
 
-"@ideamans/blog-theme@^0.3.0":
-  version "0.3.0"
-  resolved "https://registry.yarnpkg.com/@ideamans/blog-theme/-/blog-theme-0.3.0.tgz#5bf2cf7e888cb74eed63d938224ba8cafd2df4a9"
-  integrity sha512-QS6x+Cupike3+mgoyv8Q7Eji7Ag5phcoNrluP2jxu0hF8qu5AC15x91QNHpbx437mkt+wOqHxDfODxt5u5I4Mw==
+"@ideamans/blog-theme@^0.4.0":
+  version "0.4.0"
+  resolved "https://registry.yarnpkg.com/@ideamans/blog-theme/-/blog-theme-0.4.0.tgz#9772c9241986c4bce35890a2101f399235edb241"
+  integrity sha512-FTZzn1mzEFjWjNJ8wWSge2uAhbmQM4r89g/4Usw96x/knGDEa4SP5NX7BREDts+QTE0td9NTE9ZkMDUssbPV4g==
   dependencies:
     "@ideamans/products-branding-2026" "^0.4.0"
 
