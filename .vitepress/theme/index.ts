@@ -1,6 +1,12 @@
+import type { Theme } from 'vitepress'
+import { provideBlogSite } from '@ideamans/blog-theme'
+import { site } from './site'
 import './style.css'
 import Layout from './Layout.vue'
 
 export default {
-  Layout
-}
+  Layout,
+  enhanceApp({ app }) {
+    provideBlogSite(app, site)
+  },
+} satisfies Theme

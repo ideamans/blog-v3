@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import Dayjs from 'dayjs'
 import markdownItCjkFriendly from 'markdown-it-cjk-friendly'
 import { defineConfig } from 'vitepress'
+import { blogThemeHead } from '@ideamans/blog-theme/config'
 import { withMachineReadability } from 'vitepress-machine-readability'
 import { excludeNotFoundFromSitemap, writeNotFoundPage } from './not-found.js'
 import tailwindcss from '@tailwindcss/vite'
@@ -89,6 +90,8 @@ export default defineConfig(
     }
   },
   head: [
+    // 共通テーマのヘッダーの動き（下へスクロールで隠れる・メニューを外側のクリックで閉じる）
+    ...blogThemeHead(),
     ['meta', { name: 'twitter:site', content: '@ideamans' }],
     // OGP画像を持っているので大きい方。summary だと小さいサムネイルになる
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],

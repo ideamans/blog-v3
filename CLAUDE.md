@@ -6,6 +6,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 アイデアマンズ株式会社の技術ブログ。VitePressベースの静的サイトジェネレータで構築。Web高速化・画像軽量化に関するコンテンツを発信。
 
+## デザインは共通テーマ（@ideamans/blog-theme）
+
+**ヘッダー・フッター・記事の部品は npm の `@ideamans/blog-theme`**（リポジトリ `ideamans/ideamans-blog-theme`、2026-11-30〜）。
+blog・vigilante・assist-words・notes で同じものを使う。ヘッダー・フッターは製品ページ（`@ideamans/products-branding-2026`）と同じ。
+
+- **見た目を変えるときはテーマのリポジトリを直して出し直す**（このサイトの Vue に Tailwind の塊を書き足さない。ほかのブログに届かない）
+- このサイトにあるのは `.vitepress/theme/site.ts`（サイト名・マーク・ナビ・カテゴリ・フッターの段＝`BlogSite`）と、ページを部品で組む `.vue` だけ
+- **サイトの色は `style.css` の daisyUI のテーマ**（primary・secondary）。罫と面は idmpb の色で、全ブログで同じ
+- `style.css` の `@import '@ideamans/blog-theme'` は `tailwindcss` の直後に置く。`config` の `head` の `...blogThemeHead()` はヘッダーの出し入れの素のスクリプト（MPA で動く）
+- 部品の一覧と使い方は `node_modules/@ideamans/blog-theme/README.md`（エージェント向けは `llms.txt`）
+- 会社のフッター（製品・メディアの一覧）の中身は products-branding の `vue/footer-links.js`。新しいメディアを作ったらそちらに足す
+
 ## 開発コマンド
 
 ```bash
@@ -35,7 +47,7 @@ yarn publish-scheduled --dry-run
   `-apple-system, "Segoe UI", Roboto, ...` に変えた。このサイトはフォントを指定していないので、
   Windows・Linux で和文の書体が変わる
 - **daisyui は `~5.5`。** 5.7 で `btn-ghost` の挙動が変わった（`aria-current` で塗る・文字色を継承しない）。
-  ヘッダーとモバイルメニューで `btn-ghost` を使っている
+  ヘッダー（共通テーマ）で `btn-ghost` を使っている
 - **vitepress は 2.0.0-alpha（2026-11-10〜）。** vite 5 に残っていた high はこれで消えた。alpha の版を上げたら、
   出力（ページ数・head・本文）と画面を前の版と比べてから入れる
 - **`tags/[tag].paths.js` は gray-matter を直接 import している。** 消すとタグページ18枚が
@@ -145,10 +157,11 @@ image: /path/to/image.png  # オプション：OGP画像（省略時は自動生
 
 | ファイル | 役割 |
 |---------|------|
-| `Layout.vue` | ルーティング判定（Home/Article/Category/Monthly） |
-| `Article.vue` | 記事表示（前後記事リンク、サイドバー） |
+| `Layout.vue` | ルーティング判定（Home/Article/Category/Monthly ほか）。枠は共通テーマの `BlogLayout` |
+| `site.ts` | 共通テーマに渡すサイトの設定（`BlogSite`）と、記事を `BlogArticle` に直す関数 |
+| `Article.vue` | 記事表示（共通テーマの `ArticleHeader`・`ArticleBody`・前後記事・関連記事） |
+| `BlogSidebar.vue` | サイドバー（Ranklet4 の人気ランキング・カテゴリ・タグ） |
 | `posts.data.ts` | 記事一覧のContent Loader |
-| `profiles.ts` | `useData()` のラッパー（デフォルト著者設定） |
 
 ### Content Loaderパターン
 
