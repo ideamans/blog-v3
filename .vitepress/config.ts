@@ -49,7 +49,9 @@ export default defineConfig(
   mpa: true,
   lang: 'ja',
   vite: {
-    plugins: [tailwindcss()]
+    plugins: [tailwindcss()],
+    // 連載のリンク（SeriesNav・SeriesRef）が「公開済みか」を判定する基準時刻。ビルド時刻に固定する（notes と同じ）
+    define: { __SERIES_NOW__: Date.now() }
   },
   title: `ideaman's Blog`,
   description:

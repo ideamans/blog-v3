@@ -123,13 +123,19 @@ image: /path/to/image.png  # オプション：OGP画像（省略時は自動生
   knowledge の `incoming/blog.zip` の置き換えだけを許す。他のサイトにも他のセットの zip にも書けない
 - 手元の `./deploy.sh`（`~/.ssh/config` の `web-g6`）も、ビルド・サイトの rsync・zip の送信を同じようにまとめて行う
 
-**OGP画像（2026-11-30〜）:** 新しく作るときは **HTML の版下から書き出す**（notes と同じ仕組み）。
+**OGP画像（2026-11-30〜）:** **新しい記事は必ず HTML の版下から書き出す**（notes と同じ仕組み・同じ決まり）。`/ogp-image` や下の自動生成には頼らない。
 `ogp/<年>/<slug>.html` を書いて `yarn ogp` → `public/ogp/<年>/<slug>.jpg` を frontmatter の `image:` に入れる。
 仕組みと型は `@ideamans/blog-theme` の README の「OGP」、手順はスキル `blog-ogp`（`/plugin install blog-ogp@ideamans-private`）。
 色とマークは `ogp.config.json`（blog の青 `#3582b2`）。Streamline のアイコンを使った画像を初めて出すときは、
-フッターに「Icons by Streamline」を足す（`BlogLayout` の `#footer-legal`。notes の `Layout.vue` が例）。
+フッターの「Icons by Streamline」は `Layout.vue` の `#footer-legal` に入れてある（2026-12-14）。
+決まりは notes と同じ: 右下はマークの場所なので物を置かない・文字は 24px 以上・数字は記事の実測だけ（版下のコメントに出典）・
+短い句に読点を入れない・**型と地を直近の数本と続けない**（`ls ogp/<年>/` と版下の先頭のコメントで確かめる）。
 
-**OGP画像の自動生成（従来）:**
+**連載（2026-12-14〜）:** notes と同じ仕組み。`series.ts` に連載を定義し、記事の導入のあと（最初の見出しの前）に `<SeriesNav id="…" />` を置く。
+本文から連載の別の回を指すときは `<SeriesRef url="…">…</SeriesRef>`（公開前の回はリンクにならない）。題は「連載名 (回) 題」（例「mtbを試す (1) …」）、
+OGP の小見出しも同じ連載名と回にする。部品（`.vitepress/theme/Series*.vue`・`seriesState.ts`）は notes から写したもので、直すときは両方を直す。
+
+**OGP画像の自動生成（従来・2026-11-30 より前の記事だけ）:**
 - `image` 省略時: `banners.ideamans.com` でタイトル・日付・著者から動的生成
 - Twitter Card: `alogorithm2.ideamans.com` でアルゴリズム生成画像
 

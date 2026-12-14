@@ -1,16 +1,19 @@
 ---
-title: mtbをインストールして、いまのMovable Typeにつないでみた
+title: mtbを試す (1) インストールして、いまのMovable Typeにつないでみた
 excerpt: Movable TypeのサイトをAIエージェントに任せるためのツール「mtb」を、まっさらな環境に入れて、手元のMTにつなぐところまで試しました。インストールから、Claude Codeに最初の依頼をするまでの手順と画面を紹介します。
 authorId: miyanaga
 publishedAt: 2026-12-16 08:00:00
 categories: ['mt-plugins', 'tech']
 recommended: false
 draft: true
+image: /ogp/2026/mtb-install-and-connect.jpg
 ---
 
 Movable Type（以下、MT）のサイト構築と日々の更新をAIエージェントに任せるためのツール「mtb」を公開しました。この記事では、何も入っていない環境にmtbを入れて、いま動いているMTにつなぎ、Claude Codeに最初の依頼をするところまでを試します。
 
 試した環境はDebian 12のコンテナです。Claude Codeは入っていて、mtbはまだ入っていない状態から始めました。つなぐ先のMTはMT 9.3.1で、サイトが4つ入っています。
+
+<SeriesNav id="mtb" />
 
 ## mtbとは
 

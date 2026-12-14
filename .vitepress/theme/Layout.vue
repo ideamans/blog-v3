@@ -38,5 +38,7 @@ const yearMonthIndex = computed(() => {
     <Monthly v-else-if="yearMonthIndex" :year="yearMonthIndex.year" :month="yearMonthIndex.month" />
     <NotFound v-else-if="page.isNotFound" />
     <Article v-else />
+    <!-- OGP の図のアイコン（Streamline Ultimate Color）は CC BY 4.0 なので帰属表示を出す（@ideamans/blog-theme の README の「OGP」） -->
+    <template #footer-legal>Icons by&nbsp;<a href="https://www.streamlinehq.com/" rel="noopener">Streamline</a></template>
   </BlogLayout>
 </template>
