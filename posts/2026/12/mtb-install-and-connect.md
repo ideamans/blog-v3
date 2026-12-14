@@ -16,11 +16,17 @@ Movable Type（以下、MT）のサイト構築と日々の更新をAIエージ�
 
 mtbは、MTの機能をAIエージェントが扱えるコマンドとして提供するコマンドラインツールです。人がClaude CodeやCodexといったAIエージェントに依頼すると、AIエージェントがmtbを使い、MT公式のData APIを通じてMTを操作します。オープンソース（MITライセンス）で、無料で使えます。
 
+![人がAIエージェントに依頼し、AIエージェントがmtbを使ってData API経由でMTを操作する関係図](/images/2026/mtb-install/fig-relation.webp)
+
 ## 用意するもの
 
 - Data APIを有効にしたMT。MT 6系などの古いバージョンにもつなげます
 - MTのユーザー。管理者でなくても構いません
 - AIエージェント。この記事ではClaude Codeを使います
+
+つなぐまでの手順は、次の5つです。この記事も、この順に進めます。
+
+![mtbのインストール、Claude Codeのプラグインの導入、Webサービスパスワードの発行、接続先の登録、Claude Codeへの依頼の5つの手順](/images/2026/mtb-install/fig-steps.webp)
 
 ## インストールする
 
