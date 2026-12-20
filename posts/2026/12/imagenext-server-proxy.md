@@ -24,7 +24,7 @@ image/nextを自社のサイトに入れていく連載の最終回です。今�
 - AlmaLinux 9のVPS
 - 今のWebサーバー（nginx）は、そのまま同じマシンの `127.0.0.1:8080` で動かす。設定とドキュメントルートは変えない
 - その前に置いたnginxがHTTPSを受けている。今回の作業でこのnginxに足すのは、画像のパスをimagenext-serverへ回す `location` だけ
-- image/nextは公開中の0.1.1。変換の方針は既定の `webp`
+- image/nextは公開中の1.0.0。変換の方針は既定の `webp`
 
 ## しくみ
 

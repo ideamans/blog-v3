@@ -22,7 +22,7 @@ image/nextを自社のサイトに入れていく連載の4回目です。今回
 - Apache 2.4＋PHP 8.3のレンタルサーバー相当の環境（Linuxのx86_64）。ドキュメントルートは `/var/www/html`
 - `.htaccess` が使える（`mod_rewrite` が有効）
 - サーバーで使うのはブラウザとFTPだけ。cronは使わない
-- image/nextは公開中の0.1.1。変換の方針は `webp`（すべての画像をWebPにする）
+- image/nextは公開中の1.0.0。変換の方針は `webp`（すべての画像をWebPにする）
 
 ![B2Bトップページ研究のヒーローエリアのページ。各社のトップページのスクリーンショットが並ぶ](/images/2026/imagenext-php/site.webp)
 
@@ -42,14 +42,14 @@ PHP版は、`.htaccess` の規則で画像のリクエストをすべて `imagen
 
 ## 1. zipを取得する
 
-ブラウザで `https://pkg.imagenext.net/download/imagenext-php/latest/` を開き、`imagenext-php_<版>.zip` をダウンロードします。今回は `imagenext-php_0.1.1.zip`（15.6 MB）でした。同じ場所の `SHA256SUMS` で、ファイルが壊れていないかを確かめられます。
+ブラウザで `https://pkg.imagenext.net/download/imagenext-php/latest/` を開き、`imagenext-php_<版>.zip` をダウンロードします。今回は `imagenext-php_1.0.0.zip`（15.6 MB）でした。同じ場所の `SHA256SUMS` で、ファイルが壊れていないかを確かめられます。
 
 ```sh
 sha256sum --ignore-missing -c SHA256SUMS
 ```
 
 ```text
-imagenext-php_0.1.1.zip: OK
+imagenext-php_1.0.0.zip: OK
 ```
 
 展開すると、`imagenext/` というフォルダが1つできます。
