@@ -77,6 +77,22 @@ yarn publish-scheduled --dry-run
 **月別アーカイブ** (`monthly/[year]-[month].paths.js`):
 - 2017年7月から現在+1ヶ月までのルートを自動生成
 
+## 画像は WebP で配信される（image/next・2026-12-20〜）
+
+本番（web-g6）では、自社OSSの image/next（`imagenext-watch`）が記事の JPEG・PNG・GIF を WebP に変換し、
+対応ブラウザには同じURLのまま WebP を返す。記事側の作業は要らないが、**画質・形式・圧縮率を比べる記事の画像は
+変換させてはいけない**（読者が見る比較用の画像がすり替わり、記事の数字と合わなくなる）。
+
+- **比べるための画像は、ファイル名に `.raw.` を入れる**（例: `jpeg-q80.raw.jpg`、`before.raw.png`）。
+  この名前の画像は変換されず、掲載したままのバイトで配信される
+- 2026-12-20 より前の比較記事の画像（437枚）は、名前を変えずに web-g6 の
+  `vhosts/blog.ideamans.com/imagenext-watch/watch.toml` の `exclude` に一覧で入れてある。
+  既存の記事の画像の名前は変えない（URLが変わる）
+- 変換したものは `html/imagenext/` に置かれる。デプロイの rsync は `--exclude=/imagenext/` で
+  ここを消さない（`.github/workflows/publish*.yml`）。**この除外を外さないこと**
+- 確かめ方: `curl -sI -H 'Accept: image/webp' https://blog.ideamans.com/<画像のパス>` が
+  `content-type: image/webp`（`.raw.` の画像と除外した画像は元の形式のまま）
+
 ## 記事のfrontmatter
 
 ```yaml
