@@ -33,5 +33,21 @@ export const series: Series[] = [
       { url: '/2026/12/mtb-word-to-article.html', title: '入稿されたWordの原稿と写真から、記事を登録させてみた', date: '2026-12-20 08:00' },
       { url: '/2026/12/mtb-pro-trial.html', title: 'mtb Proを7日間の無料試用で使ってみた', date: '2026-12-22 08:00' }
     ]
+  },
+  {
+    id: 'imagenext',
+    title: '連載「image/next 導入記」',
+    description:
+      'サイトはそのままで画像をWebP・AVIFで配信するOSS「image/next」を、自社のWebサーバーの6つのサイトに、6つの形態で1つずつ導入した記録。レンタルサーバーやVPSで同じ形態を入れるときの手順書として読めるように、コマンドと出力、導入前後の画面をそのまま載せています。',
+    // 4〜7回目は別の担当が書いた。題と日付は各記事の frontmatter とそろえる
+    posts: [
+      { url: '/2026/12/imagenext-web-g6-overview.html', title: '自社のサーバーの6つのサイトを、6つの形態で次世代画像にした', date: '2026-12-22 08:00' },
+      { url: '/2026/12/imagenext-batch-vps-cron.html', title: 'バッチ処理を、UbuntuのVPSとnginxで定期実行する', date: '2026-12-23 08:00' },
+      { url: '/2026/12/imagenext-watch-almalinux.html', title: '監視サービスを、AlmaLinuxのVPSで常駐させる', date: '2026-12-24 08:00' },
+      { url: '/2026/12/imagenext-php-rental-server.html', title: 'PHPを、レンタルサーバーにブラウザの画面だけで導入する', date: '2026-12-25 08:00' },
+      { url: '/2026/12/imagenext-nginx-module-debian.html', title: 'nginxモジュールを、Debianのnginxに組み込む', date: '2026-12-27 08:00' },
+      { url: '/2026/12/imagenext-apache-module-ubuntu.html', title: 'Apacheモジュールを、UbuntuのApacheに組み込んでAVIFも配信する', date: '2026-12-28 08:00' },
+      { url: '/2026/12/imagenext-server-proxy.html', title: 'Webサーバーを、今のWebサーバーに手を入れずに前に置く', date: '2026-12-29 08:00' }
+    ]
   }
 ]
