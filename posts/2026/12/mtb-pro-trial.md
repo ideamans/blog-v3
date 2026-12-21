@@ -5,7 +5,6 @@ authorId: miyanaga
 publishedAt: 2026-12-22 08:00:00
 categories: ['mt-plugins', 'tech']
 recommended: false
-draft: true
 image: /ogp/2026/mtb-pro-trial.jpg
 ---
 
