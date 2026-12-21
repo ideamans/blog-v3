@@ -56,7 +56,7 @@ gpgkey=https://pkg.imagenext.net/imagenext.asc
 Key imported successfully
 （中略）
 Installed:
-  imagenext-watch-1.0.0-1.x86_64
+  imagenext-watch-1.0.1-1.x86_64
 
 Complete!
 ```

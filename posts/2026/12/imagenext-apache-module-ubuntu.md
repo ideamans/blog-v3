@@ -21,7 +21,7 @@ Apacheを `apt` や `dnf` で入れて使っているVPSなら、この形態が
 
 - Ubuntu 24.04のVPS（2 CPU・メモリ3.9 GB）
 - Apache 2.4.58（UbuntuのパッケージのApache）。ドキュメントルートは `/var/www/html`
-- image/nextは公開中の1.0.0。変換の方針は `smallest`（WebPとAVIFを作り、小さい方を残す）
+- image/nextは公開中の1.0.1。変換の方針は `smallest`（WebPとAVIFを作り、小さい方を残す）
 
 ![ideaman's Notesの記事のページ。CrUXと全ブラウザのRUMを突き合わせた記事](/images/2026/imagenext-apache-module/site.webp)
 

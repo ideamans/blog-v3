@@ -21,7 +21,7 @@ image/nextを自社のサイトに入れていく連載の5回目です。今回
 
 - Debian 13（trixie）のVPS
 - nginx 1.26.3（Debianのパッケージのnginx）。ドキュメントルートは `/var/www/html`
-- image/nextは公開中の1.0.0。変換の方針は既定の `webp`
+- image/nextは公開中の1.0.1。変換の方針は既定の `webp`
 
 ![実例に学ぶ通販「添え言葉」の記事のページ。通販サイトの画面を切り抜いた画像が並ぶ](/images/2026/imagenext-nginx-module/site.webp)
 
