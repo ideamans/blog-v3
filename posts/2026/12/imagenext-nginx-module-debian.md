@@ -2,7 +2,7 @@
 title: image/next 導入記 (5) nginxモジュールを、Debianのnginxに組み込む
 excerpt: Debian 13のVPSで動いているnginxに、image/nextのnginxモジュールをaptで入れました。設定はserver { } に空のimagenext { } を書くだけです。既存の1,586枚はimagenext-batchで2分47秒で変換し、280.3 MBが57.2 MBになりました。
 authorId: miyanaga
-publishedAt: 2026-12-27 08:00:00
+publishedAt: 2026-12-26 08:00:00
 categories: ['webp', 'web-imaging']
 recommended: false
 image: /ogp/2026/imagenext-nginx-module-debian.jpg

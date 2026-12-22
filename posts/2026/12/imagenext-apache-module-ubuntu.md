@@ -2,7 +2,7 @@
 title: image/next 導入記 (6) Apacheモジュールを、UbuntuのApacheに組み込んでAVIFも配信する
 excerpt: Ubuntu 24.04のVPSで動いているApacheに、image/nextのApacheモジュールをaptで入れました。VirtualHostに2行を足すだけで、AVIFを受け付けるブラウザにはAVIF、WebPだけのブラウザにはWebPを返します。415枚の画像は111.3 MBから17.6 MBになりました。
 authorId: miyanaga
-publishedAt: 2026-12-28 08:00:00
+publishedAt: 2026-12-27 08:00:00
 categories: ['webp', 'web-imaging']
 recommended: false
 image: /ogp/2026/imagenext-apache-module-ubuntu.jpg

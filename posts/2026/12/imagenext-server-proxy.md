@@ -2,7 +2,7 @@
 title: image/next 導入記 (7) Webサーバーを、今のWebサーバーに手を入れずに前に置く
 excerpt: 今のWebサーバーに手を入れられない、PHPもモジュールも使えない。そんなサイトのために、image/nextのWebサーバー（imagenext-server）をプロキシのモードで前に置きました。AlmaLinuxのVPSにdnfで入れ、設定は4行です。連載の最後に、6つの形態の選び方も振り返ります。
 authorId: miyanaga
-publishedAt: 2026-12-29 08:00:00
+publishedAt: 2026-12-28 08:00:00
 categories: ['webp', 'web-imaging']
 recommended: false
 image: /ogp/2026/imagenext-server-proxy.jpg
