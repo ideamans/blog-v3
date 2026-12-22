@@ -5,7 +5,6 @@ authorId: miyanaga
 publishedAt: 2026-12-23 08:00:00
 categories: ['webp', 'web-imaging', 'performance']
 recommended: false
-draft: true
 image: /ogp/2026/imagenext-batch-vps-cron.jpg
 ---
 
