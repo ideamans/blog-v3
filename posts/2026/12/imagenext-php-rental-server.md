@@ -6,7 +6,6 @@ publishedAt: 2026-12-25 08:00:00
 categories: ['webp', 'web-imaging']
 recommended: false
 image: /ogp/2026/imagenext-php-rental-server.jpg
-draft: true
 ---
 
 image/nextを自社のサイトに入れていく連載の4回目です。今回はPHP版（imagenext-php）を、**レンタルサーバー**に入れます。
