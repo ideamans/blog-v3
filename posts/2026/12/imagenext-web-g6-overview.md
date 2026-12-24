@@ -18,7 +18,7 @@ image: /ogp/2026/imagenext-web-g6-overview.jpg
 
 ## 導入すると何が変わるか
 
-まず、結果を1つ見てください。「[表示速度ボトルネックの実例研究](https://vigilante.sitespeed.info/articles/)」の記事一覧のページを、Chromeの開発者ツール（DevTools）のネットワークのパネルで、画像だけに絞って読み込んだところです。キャッシュは無効にしています。
+まず、結果を1つ見てください。「[表示速度ボトルネックの実例研究](https://vigilante.ideamans.com/articles/)」の記事一覧のページを、Chromeの開発者ツール（DevTools）のネットワークのパネルで、画像だけに絞って読み込んだところです。キャッシュは無効にしています。
 
 導入前は、記事のサムネイルがPNGのまま配信され、25件の画像で3,459 KBを転送していました。
 
@@ -53,7 +53,7 @@ image/nextは、画像を変換するコアを共通にして、それをサー�
 
 | 形態 | サイト | 環境 | 画像の数 | 画像の容量（オリジナル → 次世代版） |
 |---|---|---|---:|---|
-| [バッチ処理](https://imagenext.net/ja/batch/) | [表示速度ボトルネックの実例研究](https://vigilante.sitespeed.info/) | UbuntuのVPS・nginx。systemdのタイマーで定期実行。WebPとAVIF | 1,138 | 141.6 MB → 21.3 MB（-84.9%） |
+| [バッチ処理](https://imagenext.net/ja/batch/) | [表示速度ボトルネックの実例研究](https://vigilante.ideamans.com/) | UbuntuのVPS・nginx。systemdのタイマーで定期実行。WebPとAVIF | 1,138 | 141.6 MB → 21.3 MB（-84.9%） |
 | [監視サービス](https://imagenext.net/ja/watch/) | [ideaman's Blog](https://blog.ideamans.com/)（このブログ） | AlmaLinuxのVPS・nginx。サービスとして常駐。WebP | 7,329 | 426.8 MB → 228.0 MB（-46.6%） |
 | [PHP](https://imagenext.net/ja/php/) | [B2Bトップページ研究](https://b2b-top.whitepapers.ideamans.com/) | レンタルサーバー相当（Apache 2.4＋PHP 8.3・.htaccess）。ブラウザの設定のページだけで導入。WebP | 431 | 70.2 MB → 21.8 MB（-68.9%） |
 | [nginxモジュール](https://imagenext.net/ja/nginx-module/) | [実例に学ぶ通販「添え言葉」](https://assist-words-blog.ideamans.com/) | DebianのVPS・ディストリビューションのnginx 1.26.3。WebP | 1,586 | 280.3 MB → 57.2 MB（-79.6%） |
@@ -70,7 +70,7 @@ image/nextは、画像を変換するコアを共通にして、それをサー�
 
 | 形態 | ページ | 導入前 | 導入後 | 削減 | 画像の数 |
 |---|---|---:|---:|---:|---:|
-| バッチ処理 | [記事一覧](https://vigilante.sitespeed.info/articles/) | 3,459 KB | 540 KB | -84.4% | 25 |
+| バッチ処理 | [記事一覧](https://vigilante.ideamans.com/articles/) | 3,459 KB | 540 KB | -84.4% | 25 |
 | 監視サービス | [トップページ](https://blog.ideamans.com/) | 3,311 KB | 734 KB | -77.8% | 22 |
 | 監視サービス | [記事](https://blog.ideamans.com/2026/04/sitespeed-vigilante-blog.html) | 4,570 KB | 1,358 KB | -70.3% | 17 |
 | PHP | [記事](https://b2b-top.whitepapers.ideamans.com/sections/hero.html) | 6,319 KB | 1,900 KB | -69.9% | 42 |

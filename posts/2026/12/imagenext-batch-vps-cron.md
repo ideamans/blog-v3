@@ -10,7 +10,7 @@ image: /ogp/2026/imagenext-batch-vps-cron.jpg
 
 image/nextのバッチ処理（`imagenext-batch`）は、サイトの画像をまとめてWebP・AVIFに変換するプログラムです。常駐はせず、cronやデプロイの処理から呼び出して使います。nginxやApacheには、変換した次世代版を返し分ける設定を加えます。
 
-この回では、「[表示速度ボトルネックの実例研究](https://vigilante.sitespeed.info/)」にバッチ処理を導入した記録を紹介します。サーバーは次のような、よくあるVPSの構成です。
+この回では、「[表示速度ボトルネックの実例研究](https://vigilante.ideamans.com/)」にバッチ処理を導入した記録を紹介します。サーバーは次のような、よくあるVPSの構成です。
 
 - Ubuntu 24.04・2 CPU・メモリ3.9 GB
 - nginxで静的なHTMLと画像を配信している
@@ -241,9 +241,9 @@ Created symlink /etc/systemd/system/timers.target.wants/imagenext-batch.timer �
 同じ画像のURLに、`Accept` ヘッダーを変えて3回リクエストします。トップページの大きな写真（`ideamans-cover.jpeg`）です。
 
 ```sh
-curl -sI -H 'Accept: image/avif,image/webp,*/*' https://vigilante.sitespeed.info/ideamans-cover.jpeg
-curl -sI -H 'Accept: image/webp,*/*' https://vigilante.sitespeed.info/ideamans-cover.jpeg
-curl -sI -H 'Accept: */*' https://vigilante.sitespeed.info/ideamans-cover.jpeg
+curl -sI -H 'Accept: image/avif,image/webp,*/*' https://vigilante.ideamans.com/ideamans-cover.jpeg
+curl -sI -H 'Accept: image/webp,*/*' https://vigilante.ideamans.com/ideamans-cover.jpeg
+curl -sI -H 'Accept: */*' https://vigilante.ideamans.com/ideamans-cover.jpeg
 ```
 
 それぞれの応答から、必要な行だけを抜き出しました。
