@@ -10,7 +10,7 @@ image: /images/2026/sitespeed-vigilante/site-ogp.png
 
 実際のサイトを題材に、フロントエンドの本当のボトルネックを掘り下げるリサーチブログを始めました。
 
-- [表示速度ボトルネックの実例研究 - https://vigilante.sitespeed.info/](https://vigilante.sitespeed.info/)
+- [表示速度ボトルネックの実例研究 - https://vigilante.ideamans.com/](https://vigilante.ideamans.com/)
 
 ![表示速度ボトルネックの実例研究](/images/2026/sitespeed-vigilante/site-ogp.png)
 
@@ -36,9 +36,9 @@ PageSpeed Insightsには、サイトスピードに対する意識を社会全�
 
 具体例がないとイメージが湧きにくいので、1本ご紹介します。
 
-**検証記事:** [「サイボウズ式」トップページの表示速度ボトルネック研究](https://vigilante.sitespeed.info/2026/cybozushiki1.html)
+**検証記事:** [「サイボウズ式」トップページの表示速度ボトルネック研究](https://vigilante.ideamans.com/2026/cybozushiki1.html)
 
-> **本事例について（重要）** &nbsp;本研究は、サイボウズ株式会社様からのご依頼に基づくものではなく、当社が**自主的に研究目的で調査・検証し、公表している**ものです。検証は外部から観測可能な情報のみを対象としており、運営側の内部事情は考慮していません。掲載の取り下げ希望は[お問い合わせフォーム](https://vigilante.sitespeed.info/inquiry.html)からご連絡いただければ、異議なく対応します。
+> **本事例について（重要）** &nbsp;本研究は、サイボウズ株式会社様からのご依頼に基づくものではなく、当社が**自主的に研究目的で調査・検証し、公表している**ものです。検証は外部から観測可能な情報のみを対象としており、運営側の内部事情は考慮していません。掲載の取り下げ希望は[お問い合わせフォーム](https://vigilante.ideamans.com/inquiry.html)からご連絡いただければ、異議なく対応します。
 
 ### 動画で見るBefore／After
 
@@ -173,7 +173,7 @@ HTTPプロキシを録画モードで動かしてページを開くと、通信�
 
 掲載事例はすべて**自主的な研究目的**で調査・検証したもので、対象サイト運営企業からのご依頼に基づくものではありません。取り下げ希望があれば、異議なく対応します。
 
-[表示速度ボトルネックの実例研究 - https://vigilante.sitespeed.info/](https://vigilante.sitespeed.info/)
+[表示速度ボトルネックの実例研究 - https://vigilante.ideamans.com/](https://vigilante.ideamans.com/)
 
 ---
 
