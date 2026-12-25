@@ -6,7 +6,6 @@ publishedAt: 2026-12-26 08:00:00
 categories: ['webp', 'web-imaging']
 recommended: false
 image: /ogp/2026/imagenext-nginx-module-debian.jpg
-draft: true
 ---
 
 image/nextを自社のサイトに入れていく連載の5回目です。今回は **nginxモジュール**を、DebianのVPSで動いているnginxに入れます。
