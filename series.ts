@@ -31,7 +31,8 @@ export const series: Series[] = [
       { url: '/2026/12/mtb-install-and-connect.html', title: 'インストールして、いまのMovable Typeにつないでみた', date: '2026-12-16 08:00' },
       { url: '/2026/12/mtb-static-to-cms.html', title: '静的なHTMLのサイト48ページを、AIエージェントでCMS化してみた', date: '2026-12-18 08:00' },
       { url: '/2026/12/mtb-word-to-article.html', title: '入稿されたWordの原稿と写真から、記事を登録させてみた', date: '2026-12-20 08:00' },
-      { url: '/2026/12/mtb-pro-trial.html', title: 'mtb Proを7日間の無料試用で使ってみた', date: '2026-12-22 08:00' }
+      { url: '/2026/12/mtb-pro-trial.html', title: 'mtb Proを7日間の無料試用で使ってみた', date: '2026-12-22 08:00' },
+      { url: '/2026/12/mtb-connect-signin.html', title: 'mtb Connectで、Webサービスパスワードを使わずにつないでみた', date: '2026-12-29 08:00' }
     ]
   },
   {
