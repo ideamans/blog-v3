@@ -6,7 +6,6 @@ publishedAt: 2026-12-27 08:00:00
 categories: ['webp', 'web-imaging']
 recommended: false
 image: /ogp/2026/imagenext-apache-module-ubuntu.jpg
-draft: true
 ---
 
 image/nextを自社のサイトに入れていく連載の6回目です。今回は **Apacheモジュール**を、UbuntuのVPSで動いているApacheに入れます。
