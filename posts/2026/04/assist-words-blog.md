@@ -81,7 +81,7 @@ image: /ogp/2026/assist-words-blog-2.jpg
 
 ![Amazonの返品メッセージ](/images/2026/assist-words-blog/example-amazon.png)
 
-[Amazon](https://www.amazon.co.jp/)のカート画面には「返品は簡単です」というひと言が添えられています。たった6文字ですが、「合わなかったらどうしよう」という購入直前の不安をこの一言が消してくれます。
+[Amazon](https://www.amazon.co.jp/)のカート画面には「返品は簡単です」というひと言が添えられています。たった7文字ですが、「合わなかったらどうしよう」という購入直前の不安をこの一言が消してくれます。
 
 ### 北の快適工房の「入力お疲れ様でした！」
 
