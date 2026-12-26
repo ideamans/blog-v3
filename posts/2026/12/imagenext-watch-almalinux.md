@@ -1,11 +1,11 @@
 ---
 title: image/next 導入記 (3) 監視サービスを、AlmaLinuxのVPSで常駐させる
-excerpt: image/nextの監視サービス（imagenext-watch）を、AlmaLinux 10のVPSとnginxで動かすこのブログに導入しました。dnfでの導入から、watch.toml、check、サービスの起動までの手順と、7,329枚を6分23秒で変換したあと、新しく置いた画像が約2秒でWebPになる様子を紹介します。比較記事の画像を変換させない工夫も書きました。
+excerpt: '画像を追加したり差し替えたりするたびに、変換を気にする必要がなくなります。VPSに常駐するサービスが見張り、約2秒でWebPを用意します。7,329枚の画像があるブログでは426.8 MBが228.0 MBになりました。変換したくない画像の外し方もわかります。'
 authorId: miyanaga
 publishedAt: 2026-12-24 08:00:00
 categories: ['webp', 'web-imaging', 'performance']
 recommended: false
-image: /ogp/2026/imagenext-watch-almalinux.jpg
+image: /ogp/2026/imagenext-watch-almalinux-2.jpg
 ---
 
 image/nextの監視サービス（`imagenext-watch`）は、サーバーで常駐して、ドキュメントルートの画像を見張るプログラムです。画像が追加・差し替えされると数秒後にWebP・AVIFの次世代版を作り、画像が削除されると次世代版も削除します。配信はnginxやApacheが受け持ち、image/nextはリクエストのたびの処理には関わりません。

@@ -1,11 +1,11 @@
 ---
 title: 通販サイトの「添え言葉」を集めるブログを始めました
-excerpt: '通販サイトで見かける気の利いたひと言「添え言葉」を集めるブログを始めました。なぜ「マイクロコピー」ではなくこの呼び方にしたのか、実例とあわせて紹介します。'
+excerpt: '「カートに入れる」の近くにどんなひと言を添えるか、迷ったときに実在の通販サイトの例から探せます。返品、送料、フォーム入力などの不安を和らげる文言を、画面と理由つきで集めました。商品ページやカートの文言を見直すヒントになります。'
 authorId: miyanaga
 publishedAt: 2026-04-02 10:00:00
 categories: ['cvr', 'performance']
 recommended: false
-image: /images/2026/assist-words-blog/site-ogp.png
+image: /ogp/2026/assist-words-blog-2.jpg
 ---
 
 通販サイトを見ていると、工夫を感じられるひと言をよく目にします。

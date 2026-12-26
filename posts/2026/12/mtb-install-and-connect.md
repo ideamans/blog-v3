@@ -1,11 +1,11 @@
 ---
 title: mtbを試す (1) インストールして、いまのMovable Typeにつないでみた
-excerpt: Movable TypeのサイトをAIエージェントに任せるためのツール「mtb」を、まっさらな環境に入れて、手元のMTにつなぐところまで試しました。インストールから、Claude Codeに最初の依頼をするまでの手順と画面を紹介します。
+excerpt: 'いま動いているMovable Typeを、Claude CodeなどのAIエージェントに日本語で頼んで操作できるようになります。使うのは無料のオープンソース「mtb」で、MT 6系などの古い版にもつながります。導入から最初の依頼までを、5つの手順と画面で追えます。'
 authorId: miyanaga
 publishedAt: 2026-12-16 08:00:00
 categories: ['mt-plugins', 'tech']
 recommended: false
-image: /ogp/2026/mtb-install-and-connect.jpg
+image: /ogp/2026/mtb-install-and-connect-2.jpg
 ---
 
 Movable Type（以下、MT）のサイト構築と日々の更新をAIエージェントに任せるためのツール「mtb」を公開しました。この記事では、何も入っていない環境にmtbを入れて、いま動いているMTにつなぎ、Claude Codeに最初の依頼をするところまでを試します。

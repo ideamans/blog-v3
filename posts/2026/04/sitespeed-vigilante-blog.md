@@ -1,11 +1,11 @@
 ---
 title: 表示速度ボトルネックの「実例研究」ブログを始めました
-excerpt: '実在するサイトを題材にフロントエンドのボトルネックを掘り下げる研究ブログを始めました。サイボウズ式トップページでは Lighthouse スコアが72から100になりました。'
+excerpt: 'PageSpeed Insightsの助言に従っても成果が見えないとき、どこから手を付けるべきかを実在サイトの検証例から学べます。紹介する例では、外部タグなどの影響を取り除くシミュレーションで、Lighthouseのスコアが72から100になりました。'
 authorId: miyanaga
 publishedAt: 2026-04-19 10:00:00
 categories: ['performance', 'core-web-vitals']
 recommended: false
-image: /images/2026/sitespeed-vigilante/site-ogp.png
+image: /ogp/2026/sitespeed-vigilante-blog-2.jpg
 ---
 
 実際のサイトを題材に、フロントエンドの本当のボトルネックを掘り下げるリサーチブログを始めました。

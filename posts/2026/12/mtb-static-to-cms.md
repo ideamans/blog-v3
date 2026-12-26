@@ -1,11 +1,11 @@
 ---
 title: mtbを試す (2) 静的なHTMLのサイト48ページを、AIエージェントでCMS化してみた
-excerpt: 静的なHTMLで作られた48ページのWebサイトを、Claude Codeとmtbで空のMovable Typeに構築し、運用マニュアルまで作ってもらいました。mtbのチュートリアルをまっさらな環境から通した記録をもとに、頼んだ内容、かかった時間とAIの費用、人に残った作業を紹介します。
+excerpt: '静的なHTMLのサイトを、担当者が自分で更新できるMovable Typeのサイトに作り替える作業をAIに任せられます。架空の48ページのサイトでは、設計から運用マニュアルまで約1時間、AIの費用は$14.36でした。人が判断する所と残る作業もわかります。'
 authorId: miyanaga
 publishedAt: 2026-12-18 08:00:00
 categories: ['mt-plugins', 'tech']
 recommended: false
-image: /ogp/2026/mtb-static-to-cms.jpg
+image: /ogp/2026/mtb-static-to-cms-2.jpg
 ---
 
 [前回の記事](/2026/12/mtb-install-and-connect.html)では、mtbをインストールして、Movable Type（以下、MT）につなぐところまでを試しました。今回は、その先の本番です。静的なHTMLで作られた48ページのWebサイトを、Claude Codeとmtbで、MTで更新できるサイトに作り替えてもらいました。

@@ -1,11 +1,11 @@
 ---
 title: '「サイトスピード クロニクル」を「振り返り・競合比較」にリブランディング'
-excerpt: '「サイトスピード クロニクル」を「サイトスピード 振り返り・競合比較」にリブランディングしました。AIレビュー、スライド／PDF出力、カスタムレポートを追加しています。'
+excerpt: '表示速度のグラフを見ても良し悪しの判断に迷う方が、AIのコメントを手がかりに状況を説明できるようになります。5年分の推移と競合比較は、1ページ1トピックのスライドやPDFにして会議で使えます。無料で、比べる競合も自分で選べます。'
 authorId: miyanaga
 publishedAt: 2026-04-01 12:00:00
 categories: ['performance', 'core-web-vitals']
 recommended: false
-image: /images/2026/sitespeed-lookback/ogp.jpg
+image: /ogp/2026/sitespeed-lookback-2.jpg
 ---
 
 2025年10月に公開した「サイトスピード クロニクル」を、**「サイトスピード 振り返り・競合比較」** としてリブランディングしました。URLも `chronicle.sitespeed.info` から `lookback.sitespeed.info` に変更しています（旧URLは自動リダイレクトされるため、ブックマークの変更は不要です）。

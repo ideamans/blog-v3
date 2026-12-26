@@ -1,11 +1,11 @@
 ---
 title: Ranklet4の新機能 - JSON API / デザインギャラリー / AIレビュー / ビルボード
-excerpt: 'GA4連携のランキングウィジェット Ranklet4 に、JSON API とデザインギャラリーを追加しました。既存のAIレビューとビルボード機能とあわせて紹介します。'
+excerpt: 'HTMLやCSSの知識がなくても、14種類のデザインから選んで人気記事ランキングをサイトに載せられます。順位の変動はAIが文章にまとめ、週次や月次のメールで届きます。法人プランと専有プランなら、JSON APIで自社のシステムにも取り込めます。'
 authorId: miyanaga
 publishedAt: 2026-03-27 12:00:00
 categories: ['ranklet']
 recommended: false
-image: /images/2026/ranklet4-new-features/ogp.jpg
+image: /ogp/2026/ranklet4-new-features-2.jpg
 ---
 
 GA4連携のランキングウィジェットサービス「[Ranklet4](https://ranklet4.com/)」に、新機能を追加しました。今回新たに加わったJSON APIとデザインギャラリーに加え、以前から提供しているAIレビューとビルボード機能もあわせてご紹介します。

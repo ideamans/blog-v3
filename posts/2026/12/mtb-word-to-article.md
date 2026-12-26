@@ -1,11 +1,11 @@
 ---
 title: mtbを試す (3) 入稿されたWordの原稿と写真から、記事を登録させてみた
-excerpt: ライターから届いたWordの原稿と写真のzipを、そのままClaude Codeに渡してMovable Typeの記事として登録させました。写真の変換から下書きの登録までが約1分半、公開と表示の確認が18秒でした。赤字の指示の扱いも含めて、画面とともに紹介します。
+excerpt: 'Wordからの書き写し、写真の変換、赤字の指示の反映といった入稿の手作業を、AIに任せられます。原稿と写真4枚のzipを渡した例では、1分31秒でMovable Typeに下書きができました。人は管理画面で内容を確かめてから公開を頼めます。'
 authorId: miyanaga
 publishedAt: 2026-12-20 08:00:00
 categories: ['mt-plugins', 'tech']
 recommended: false
-image: /ogp/2026/mtb-word-to-article.jpg
+image: /ogp/2026/mtb-word-to-article-2.jpg
 ---
 
 Movable Type（以下、MT）のサイトでは、構築よりも日々の更新のほうがずっと長く続きます。なかでも手間のかかる作業は、ライターから届いた原稿の入稿です。Wordから本文を写し、写真を変換してアップロードし、見出しや引用を組み、赤字の指示を消し忘れていないか確かめる。1本ごとに、この作業を繰り返します。

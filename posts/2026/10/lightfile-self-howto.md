@@ -1,11 +1,11 @@
 ---
 title: LightFile Selfの使い方 ZIPで画像をまとめて最適化する
-excerpt: '無料の画像最適化サービスLightFile Selfで、通販サイトの画像136枚をZIPでアップロードし、18.5 MBを8.59 MB（-53.6%）にしました。ZIPの作り方から結果の受け取り方、明細の読み方、画質の確かめ方までを画面つきで紹介します。'
+excerpt: 'サーバーにツールを入れなくても、画像のフォルダをZIPで送れば、まとめて軽くして差し替えられます。通販サイトの画像136枚では、18.5 MBが54秒で8.59 MBになりました。無料・登録不要で、1枚ごとの削減率と画質の確かめ方もわかります。'
 authorId: miyanaga
 publishedAt: 2026-10-28 08:00:00
 categories: ['lightfile', 'web-imaging', 'performance']
 recommended: false
-image: /images/2026/lightfile-self-howto/ogp.jpg
+image: /ogp/2026/lightfile-self-howto-2.jpg
 ---
 
 サイトの画像が重いのはわかっていても、サーバーにツールを入れたり、1枚ずつ画像編集ソフトで書き出し直したりするのは手間がかかります。

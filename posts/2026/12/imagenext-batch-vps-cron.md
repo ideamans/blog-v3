@@ -1,11 +1,11 @@
 ---
 title: image/next 導入記 (2) バッチ処理を、UbuntuのVPSとnginxで定期実行する
-excerpt: image/nextのバッチ処理（imagenext-batch）を、Ubuntu 24.04のVPSとnginxで動かすサイトに導入しました。リポジトリの追加から、設定ファイルの2行、1,138枚の一括変換（11分14秒）、nginxの設定、systemdのタイマーでの定期実行までを、実際のコマンドと出力で紹介します。画像の容量は141.6 MBから21.3 MBになりました。
+excerpt: '新しい画像を手で変換しなくても、15分ごとの定期実行でWebPとAVIFがそろうようになります。必要なのはWebサーバーの設定の変更と、定期実行の登録です。UbuntuとnginxのVPSでは、1,138枚の画像が141.6 MBから21.3 MBになりました。'
 authorId: miyanaga
 publishedAt: 2026-12-23 08:00:00
 categories: ['webp', 'web-imaging', 'performance']
 recommended: false
-image: /ogp/2026/imagenext-batch-vps-cron.jpg
+image: /ogp/2026/imagenext-batch-vps-cron-2.jpg
 ---
 
 image/nextのバッチ処理（`imagenext-batch`）は、サイトの画像をまとめてWebP・AVIFに変換するプログラムです。常駐はせず、cronやデプロイの処理から呼び出して使います。nginxやApacheには、変換した次世代版を返し分ける設定を加えます。

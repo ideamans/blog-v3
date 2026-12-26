@@ -1,11 +1,11 @@
 ---
 title: mtbを試す (4) mtb Proを7日間の無料試用で使ってみた
-excerpt: mtbの商用の拡張「mtb Pro」を、7日間の無料試用で試しました。拡張を入れてライセンスを有効にし、Data APIではできない「記事の作成者の変更」をClaude Codeに依頼するまでの手順と画面を紹介します。
+excerpt: '記事の作成者の変更など、これまでMovable Typeの管理画面で1件ずつ行っていた操作もAIに頼めます。試した例では5件をまとめて変更し、権限の付与の前には人に確認を求めました。操作はログに残ります。7日間の試用にクレジットカードは要りません。'
 authorId: miyanaga
 publishedAt: 2026-12-22 08:00:00
 categories: ['mt-plugins', 'tech']
 recommended: false
-image: /ogp/2026/mtb-pro-trial.jpg
+image: /ogp/2026/mtb-pro-trial-2.jpg
 ---
 
 mtbは、Movable Type（以下、MT）の公式のData APIを通じて、AIエージェントにMTを操作させるツールです。Data APIは機能が充実していますが、管理画面でしかできない操作もいくつか残っています。記事の作成者の変更、テーマの導入、カスタムブロックの作成などです。
