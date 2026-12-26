@@ -1,11 +1,11 @@
 ---
 title: 振り返り・競合比較の使い方 表示速度を5年分さかのぼる
-excerpt: '無料ツール「サイトスピード 振り返り・競合比較」で、自社サイトの表示速度を最大60か月さかのぼり、AIが挙げた競合と順位を比べる方法を紹介します。Chromeの実測データ（CrUX）の読み方、p75の意味、レポートの見方を、弊社ブログのレポートを例に説明します。'
+excerpt: 'タグを入れられない競合サイトとも、表示速度を同じものさしで比べられます。使うのはChromeの利用者の実測データで、ドメインを入れるだけです。最大5年分の推移から、リニューアルや画像の最適化の前後で速さがどう動いたかも振り返れます。'
 authorId: miyanaga
 publishedAt: 2026-10-29 08:00:00
 categories: ['performance', 'core-web-vitals']
 recommended: false
-image: /images/2026/sitespeed-lookback-howto/ogp.jpg
+image: /ogp/2026/sitespeed-lookback-howto-2.jpg
 ---
 
 「うちのサイトの速さは、競合と比べてどうなのか」は、気になっても確かめにくいことの一つです。他社のサイトには計測のタグを入れられないからです。

@@ -98,7 +98,7 @@ yarn publish-scheduled --dry-run
 ```yaml
 ---
 title: 記事タイトル（10〜30文字程度）
-excerpt: 記事の概要（省略時は本文から自動生成）
+excerpt: 誰が・何をできるようになるか（省略時は本文から自動生成されるので必ず書く）
 authorId: miyanaga  # kikuchi, nose, miyanaga のいずれか
 publishedAt: 2025-05-27 13:56:00
 categories: ['tech', 'performance']  # categories.ts の basename を使用
@@ -139,17 +139,22 @@ image: /path/to/image.png  # オプション：OGP画像（省略時は自動生
   knowledge の `incoming/blog.zip` の置き換えだけを許す。他のサイトにも他のセットの zip にも書けない
 - 手元の `./deploy.sh`（`~/.ssh/config` の `web-g6`）も、ビルド・サイトの rsync・zip の送信を同じようにまとめて行う
 
+**主役は記事の題ではなく「誰に・何が得られるか」（2026-12-26〜。宮永さんの指示）。** SNS で初めて見る人には、連載名やサブタイトルでは
+誰のための何の話か伝わらない。型は `ogp-benefit` を使い、対象の読者 → 得られること（大きく）→ 証拠（記事の実測・画面）→ 記事の題（小さく）の順に置く。
+**excerpt（概要） も同じ観点**で「誰が・何をできるようになるか・何が解消するか」から書く。「〜を紹介」「〜を解説」で終わる記事の説明にしない（60〜160字）。
+月報だけは対象外。2025年以降の公開済みの記事は 2026-12-26 に作り直した（ファイル名の末尾が `-2`）。
+
 **OGP画像（2026-11-30〜）:** **新しい記事は必ず HTML の版下から書き出す**（notes と同じ仕組み・同じ決まり）。`/ogp-image` や下の自動生成には頼らない。
 `ogp/<年>/<slug>.html` を書いて `yarn ogp` → `public/ogp/<年>/<slug>.jpg` を frontmatter の `image:` に入れる。
 仕組みと型は `@ideamans/blog-theme` の README の「OGP」、手順はスキル `blog-ogp`（`/plugin install blog-ogp@ideamans-private`）。
 色とマークは `ogp.config.json`（blog の青 `#3582b2`）。Streamline のアイコンを使った画像を初めて出すときは、
 フッターの「Icons by Streamline」は `Layout.vue` の `#footer-legal` に入れてある（2026-12-14）。
 決まりは notes と同じ: 右下はマークの場所なので物を置かない・文字は 24px 以上・数字は記事の実測だけ（版下のコメントに出典）・
-短い句に読点を入れない・**型と地を直近の数本と続けない**（`ls ogp/<年>/` と版下の先頭のコメントで確かめる）。
+短い句に読点を入れない・**地と証拠の種類を直近の数本と続けない**（`ls ogp/<年>/` と版下の先頭のコメントで確かめる）。
 
 **連載（2026-12-14〜）:** notes と同じ仕組み。`series.ts` に連載を定義し、記事の導入のあと（最初の見出しの前）に `<SeriesNav id="…" />` を置く。
 本文から連載の別の回を指すときは `<SeriesRef url="…">…</SeriesRef>`（公開前の回はリンクにならない）。題は「連載名 (回) 題」（例「mtbを試す (1) …」）、
-OGP の小見出しも同じ連載名と回にする。部品（`.vitepress/theme/Series*.vue`・`seriesState.ts`）は notes から写したもので、直すときは両方を直す。
+OGP では左下の題（`.from`）にだけ連載名と回を入れる。部品（`.vitepress/theme/Series*.vue`・`seriesState.ts`）は notes から写したもので、直すときは両方を直す。
 
 **OGP画像の自動生成（従来・2026-11-30 より前の記事だけ）:**
 - `image` 省略時: `banners.ideamans.com` でタイトル・日付・著者から動的生成

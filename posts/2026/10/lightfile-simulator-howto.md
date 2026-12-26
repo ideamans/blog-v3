@@ -1,11 +1,11 @@
 ---
 title: 画像最適化無料診断の使い方とレポートの読み方
-excerpt: '画像最適化無料診断（LightFile Simulator）で通販サイトのトップページを実際に診断し、画像の重さ、WebPやLightFileで最適化したときの削減見込み、画質の見比べ方、社内共有用のスライドの出し方までを画面つきで紹介します。'
+excerpt: '「画像を軽くするとどれだけ変わるのか」を、社内に数字で説明できるようになります。ページのURLを入れると、題材の通販サイトでは52秒で、WebPにした場合に74.6%減という見込みが出ました。結果は7枚のスライドやPDFにして稟議に使えます。'
 authorId: miyanaga
 publishedAt: 2026-10-27 14:51:00
 categories: ['lightfile', 'web-imaging', 'performance']
 recommended: false
-image: /images/2026/lightfile-simulator-howto/ogp.jpg
+image: /ogp/2026/lightfile-simulator-howto-2.jpg
 ---
 
 「うちのサイトの画像は重いのか」「最適化したら本当に軽くなるのか」を、社内に説明できる数字で確かめたいことがあります。

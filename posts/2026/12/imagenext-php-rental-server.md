@@ -1,11 +1,11 @@
 ---
 title: image/next 導入記 (4) PHPを、レンタルサーバーにブラウザの画面だけで導入する
-excerpt: SSHもrootも使えないレンタルサーバーを想定して、image/nextのPHP版をFTPで置き、ブラウザの設定のページだけで導入しました。431枚の画像は70.2 MBから21.8 MBに、ページの画像の転送量は6,319 KBから1,900 KBになりました。
+excerpt: 'SSHもrootも使えないレンタルサーバーで、FTPとブラウザだけで画像をWebP配信に切り替えられます。必要なのはApacheの.htaccessとPHPです。同じ条件の環境では、431枚の画像が70.2 MBから21.8 MBになりました。使えるかどうかは画面で点検できます。'
 authorId: miyanaga
 publishedAt: 2026-12-25 08:00:00
 categories: ['webp', 'web-imaging']
 recommended: false
-image: /ogp/2026/imagenext-php-rental-server.jpg
+image: /ogp/2026/imagenext-php-rental-server-2.jpg
 ---
 
 image/nextを自社のサイトに入れていく連載の4回目です。今回はPHP版（imagenext-php）を、**レンタルサーバー**に入れます。

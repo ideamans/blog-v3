@@ -1,7 +1,7 @@
 ---
 # Astrowind
 title: '「通販サイトスピード改善、結局いくら儲かる？」無料診断'
-excerpt: '通販サイトのスピード改善で実際いくら儲かるのかを短期集中の解析で示す無料診断です。改善率5%・10%・20%それぞれの収益増を、売上予測モデルで試算します。'
+excerpt: '通販サイトの表示を5%・10%・20%速くしたとき、売上がどれだけ増えるかを自社の実測データから試算できます。改善の費用に見合うかを、着手前に社内で判断するための材料になります。月間10万PV以上の通販サイトが対象で、先着10サイトまで無料です。'
 updateDate: 2025-04-07
 publishedDate: 2025-04-07
 tags: 
@@ -10,7 +10,7 @@ tags:
   - performance
 
 author: miyanaga
-image: https://blog.ideamans.com/assets/CleanShot%202025-04-03%20at%2007.17.08%402x.png
+image: /ogp/2025/sitespeed-potenrial-free-session-2.jpg
 category: performance
 
 # カスタム

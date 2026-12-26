@@ -1,11 +1,11 @@
 ---
 title: 無料サービス「LightFile Self」をリリース
-excerpt: '無料の画像最適化サービス「LightFile Self」を公開しました。ZIPをアップロードするだけで、1ファイルずつ最適な圧縮率を判定し、画質を保ったまま容量を削減します。'
+excerpt: 'サイトの画像を1枚ずつ調整する手間なしに、フォルダごとまとめて軽くできます。JPEGとPNGをZIPで送ると、画質を保てる圧縮率を1枚ずつ判定し、同じフォルダ構成で返します。無料・会員登録不要で、ZIPは300MBまで使えます。'
 authorId: miyanaga
 publishedAt: 2025-08-22 11:00:00
 categories: ['lightfile', 'cloud-cost', 'web-imaging']
 recommended: false
-image: /images/2025/lightfile-self/ogp.jpg
+image: /ogp/2025/lightfile-self-2.jpg
 ---
 
 画像最適化技術を無料で提供する「LightFile Self」を本日リリースしました。

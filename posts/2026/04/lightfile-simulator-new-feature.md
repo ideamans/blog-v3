@@ -1,11 +1,11 @@
 ---
 title: 画像最適化無料診断に「画像配信効率」と「次世代フォーマット採用率」を追加
-excerpt: '画像最適化無料診断に「画像配信効率」と「次世代フォーマット採用率」を追加しました。ECサイト画像白書2026の調査データに基づく5段階評価で位置づけがわかります。'
+excerpt: 'URLを入れるだけで、自社のページの画像が重いのか軽いのかを5段階で判定できます。基準は通販サイト約300サイトの調査データです。WebPやAVIFの採用率と、最適化でどこまで軽くなるかもグラフで見られ、改善に取り組むかを決める材料になります。'
 authorId: miyanaga
 publishedAt: 2026-04-02 16:00:00
 categories: ['lightfile', 'web-imaging', 'performance']
 recommended: false
-image: /images/2026/lightfile-simulator-new-feature/screenshot.png
+image: /ogp/2026/lightfile-simulator-new-feature-2.jpg
 ---
 
 弊社が提供している[画像最適化無料診断（LightFile Simulator）](https://simulator.lightfile.net/)に、新しい評価指標を追加しました。

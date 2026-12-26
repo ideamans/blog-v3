@@ -1,11 +1,11 @@
 ---
 title: image/next 導入記 (1) 自社のサーバーの6つのサイトを、6つの形態で次世代画像にした
-excerpt: サイトはそのままで画像をWebP・AVIFで配信するOSS「image/next」を、自社のWebサーバーの6つのサイトに、それぞれ別の形態で導入しました。どの環境にどの形態を選んだか、画像の容量とページの転送量がどう変わったかをまとめます。記事一覧のページでは、画像の転送量が3,459 KBから540 KBになりました。
+excerpt: 'レンタルサーバーでもVPSでも、環境に合う方法を選んで、サイトを作り替えずに画像をWebPやAVIFで配信できます。自社の6サイトに別々の方法で導入した実測つきです。記事一覧のページでは、画像の転送量が3,459 KBから540 KBになりました。'
 authorId: miyanaga
 publishedAt: 2026-12-22 08:00:00
 categories: ['webp', 'web-imaging', 'performance']
 recommended: false
-image: /ogp/2026/imagenext-web-g6-overview.jpg
+image: /ogp/2026/imagenext-web-g6-overview-2.jpg
 ---
 
 アイデアマンズは、小規模サイトの画像を、サイトはそのままで次世代画像フォーマット（WebP・AVIF）に変換して配信するツールセット「image/next」を、オープンソースで公開しました。
