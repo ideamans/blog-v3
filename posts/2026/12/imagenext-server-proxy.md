@@ -6,7 +6,6 @@ publishedAt: 2026-12-28 08:00:00
 categories: ['webp', 'web-imaging']
 recommended: false
 image: /ogp/2026/imagenext-server-proxy.jpg
-draft: true
 ---
 
 image/nextを自社のサイトに入れていく連載の最終回です。今回は **Webサーバー（imagenext-server）** を、**プロキシのモード**で使います。
