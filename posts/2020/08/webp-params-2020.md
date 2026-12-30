@@ -25,6 +25,10 @@ subTheme: bs4
 recommended: false
 ---
 
+### PNGをWebPに変換する方法
+
+`cwebp`コマンドに`-lossless -metadata icc`を付けて実行する。PNGはロスレス(可逆)圧縮方式なので、WebPに変換するときも`-lossless`を指定するのが基本。ICCプロファイルを保持したい場合は`-metadata icc`も合わせて指定する。
+
 ## 「WebPは軽いけど画質が悪い」と安易に誤解しないために
 
 従来のJPEG画像やPNG画像をWebPに変換する代表的なコマンドが[cwebp](https://developers.google.com/speed/webp/docs/cwebp) です。
