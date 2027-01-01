@@ -9,6 +9,7 @@ import { withMachineReadability } from 'vitepress-machine-readability'
 import { excludeNotFoundFromSitemap, writeNotFoundPage } from './not-found.js'
 import tailwindcss from '@tailwindcss/vite'
 import { crosslinkPlugin } from './crosslink-plugin.js'
+import { insertVigilanteBanner } from './vigilante-banner.js'
 import { categories as categoryList } from '../categories.js'
 import { getCategoryLabel } from '../categories.js'
 // @ts-ignore ビルド済みの単一ファイル（services/knowledge が配布元）
@@ -233,6 +234,10 @@ export default defineConfig(
       }
     }
   },
+  // 記事の中間の h2 の上に、vigilante の記事バナーを差し込む
+  transformHtml: (html, _id, { pageData }) =>
+    insertVigilanteBanner(html, pageData, (path) => /^(posts\/)?\d{4}\/\d{2}\/(?!index\.md$)[^/]+\.md$/.test(path)),
+
   transformHead: ({ head, pageData }) => {
     const siteUrl = 'https://blog.ideamans.com'
 
